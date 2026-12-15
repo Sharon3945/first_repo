@@ -1,0 +1,101 @@
+
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f0ff;
+    color: #333;
+    margin: 0;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+/* Main heading */
+h1 {
+    background: linear-gradient(120deg, #6c63ff, #a78bfa);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #b5b0e8;
+}
+
+/* Other headings */
+h2 {
+    color: #6c63ff;
+    text-align: center;
+}
+
+h3 {
+    color: #e879a9;
+    text-align: center;
+}
+
+/* Paragraph */
+p {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 6px solid #6c63ff;
+    box-shadow: 0 4px 12px #ddd;
+    text-align: justify;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Lists */
+ul, ol {
+    background: white;
+    padding: 25px 45px;
+    margin: 25px auto;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #ddd;
+}
+
+li {
+    padding: 8px;
+    color: #555;
+}
+
+/* Image */
+img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #aaa;
+}
+
+/* Links */
+a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    background: #6c63ff;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #e879a9;
+    transform: scale(1.05);
+}
+
+/* Video */
+video {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #aaa;
+}
