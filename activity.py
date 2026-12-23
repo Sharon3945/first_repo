@@ -1,0 +1,5 @@
+print("5" + "5")     
+print(5 + 5)       
+print("18" == 18)  
+print("10" > "2")    
+print(10 > 2)
